@@ -2,7 +2,7 @@
 #include "info.h"
 
 void print_version(){
-	printf("Version: 1.0.0\n");
+	printf("Version: 1.1.0\n");
 }
 
 void print_author(){
